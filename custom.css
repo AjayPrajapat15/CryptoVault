@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+.my-txn-btn {
+    width: 250px;
+    height: 100px;
+    background: #b87333;
+    color: #fff;
+    border-radius: 16px;
+    text-align: center;
+    padding-top: 25px;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+
+.my-txn-btn::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.1), transparent);
+    transform: rotate(25deg);
+    top: -100%;
+    left: -100%;
+    transition: 0.5s;
+}
+
+.my-txn-btn:hover::before {
+    top: 100%;
+    left: 100%;
+}
+
+.my-txn-btn:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+
+/* Icon circle */
+.my-txn-btn i {
+    font-size: 18px;
+    background: #2563eb;
+    padding: 15px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+/* Text */
+.my-txn-btn span {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.btn-container {
+    display: flex;
+    gap: 20px;              /* buttons ke beech space */
+    flex-wrap: wrap;        /* next line me aa jayega */
+}
